@@ -4,13 +4,13 @@ The [publications page](https://cigmo.github.io/publications/) lists papers by C
 acknowledge CIGMO's funding: the PSAAP-IV Focused Investigatory Center, DOE/NNSA Award
 **DE-NA0004261**. The grant started in 2025, so nothing earlier can qualify.
 
-| What                                 | Where                                                            |
-| ------------------------------------ | ---------------------------------------------------------------- |
-| The papers                           | `_bibliography/papers.bib`                                       |
-| Page text                            | `_pages/publications.md`                                         |
-| Names that get underlined            | `scholar.members` in `_config.yml`                               |
-| Underlining logic                    | `_layouts/bib.liquid` (look for `author_full_name`)              |
-| Search script                        | `bin/find_cigmo_publications.py`                                 |
+| What                      | Where                                               |
+| ------------------------- | --------------------------------------------------- |
+| The papers                | `_bibliography/papers.bib`                          |
+| Page text                 | `_pages/publications.md`                            |
+| Names that get underlined | `scholar.members` in `_config.yml`                  |
+| Underlining logic         | `_layouts/bib.liquid` (look for `author_full_name`) |
+| Search script             | `bin/find_cigmo_publications.py`                    |
 
 ## What counts
 
