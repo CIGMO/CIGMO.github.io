@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+CALSCALE:GREGORIAN
+VERSION:2.0
+X-WR-CALNAME:CIGMO Seminar Series - Min Wang
+METHOD:PUBLISH
+PRODID:-//CIGMO//Seminar Series//EN
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZNAME:EDT
+TZOFFSETTO:-0400
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZNAME:EST
+TZOFFSETTO:-0500
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cigmo-seminar-9-20261106@cigmo
+DTSTAMP:20261103T120000Z
+DTSTART;TZID=America/New_York:20261106T140000
+DTEND;TZID=America/New_York:20261106T150000
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+SEQUENCE:0
+SUMMARY:CIGMO Seminar Series - Min Wang
+LOCATION:Coda Building\, Room 230\, 756 W Peachtree St NW\, Atlanta\, GA
+URL:https://gatech.zoom.us/j/95186992526?pwd=EOgKujcbupQvplMDWFpcXBzbxYo
+ h09.1
+DESCRIPTION:Speaker: Min Wang (Los Alamos National Laboratory)\nTitle: B
+ ridging Particle-scale Physics to Continuum Closure for Particle-laden 
+ Flows\n\nAbstract: The phase interaction models for disperse multiphase
+  flows are crucial for modeling various scientific and engineering appl
+ ications. In the existing theory of disperse multiphase flows\, phase i
+ nteractions are represented as forces between the phases. It is well kn
+ own that models using only force-based interactions are ill-posed\, res
+ ulting in non-hyperbolic governing equations. In this work\, using ense
+ mble averaging and nearest particle statistics\, the fluid-particle pha
+ se interaction is decomposed into a particle-mean-field force (represen
+ ting the conventional drag force) and the divergence of the particle-fl
+ uid-particle (PFP) stress. To explore the physics of PFP stress and dev
+ elop a practical mathematical model\, a series of particle-scale-resolv
+ ed simulations have been conducted using CFD-DEM-IBM.\n\nIt is found th
+ at for a fluid-particle system with high particle-fluid density ratios\
+ , the PFP stress is attractive along the flow direction and repulsive i
+ n the direction perpendicular to the flow. This serves as the macroscop
+ ic representation of the well-known drafting-kissing-tumbling (DKT) phe
+ nomena observed in experiments\, which is still absent in existing part
+ icle-laden flow theories. To quantify the essential physics\, a prelimi
+ nary PFP stress model\, expressed in terms of particle volume fraction 
+ and Reynolds number\, is proposed based on physical principles and part
+ icle-resolved direct numerical simulations.\n\nJoin Zoom Meeting\nhttps
+ ://gatech.zoom.us/j/95186992526?pwd=EOgKujcbupQvplMDWFpcXBzbxYoh09.1\nM
+ eeting ID: 951 8699 2526\nPasscode: 404286
+END:VEVENT
+END:VCALENDAR
