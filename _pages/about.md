@@ -28,7 +28,7 @@ CIGMO is the Center for Information Geometric Mechanics and Optimization.
 At CIGMO, we research and develop a comprehensive numerical treatment of inequality-constrained problems in computational mechanics.
 The center targets active research areas central to the NNSA mission, including single- and multi-component flows in the high-Mach-number regime and the mechanical response of geometrically complex solids and structures under extreme loading (high strain rates and pressures).
 This work provides the missing link between scientific computing and the information geometry of inequality constraints.
-CIGMO is a collaboration among Brown University, the Courant Institute at New York University, and Georgia Tech.
+CIGMO is a collaboration among Brown University, the Courant Institute at New York University, Georgia Tech, the University of Texas at Austin, and Vanderbilt University.
 It is funded by the U.S. Department of Energy and the National Nuclear Security Administration under the [PSAAP IV program](https://psaap.llnl.gov/).
 
 Systematic geometric frameworks for equality constraints—such as incompressibility of materials, energy conservation, and targets in controlled systems—are landmark achievements of computational science and engineering (CSE).
