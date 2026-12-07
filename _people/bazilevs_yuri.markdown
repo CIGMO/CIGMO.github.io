@@ -2,7 +2,7 @@
 layout: page
 title: Yuri Bazilevs
 description: Co-PI
-affiliation: Brown University
+affiliation: Vanderbilt University
 importance: 1
 img: assets/img/profile_pictures/bazilevs_yuri.jpg
 category: senior personnel
