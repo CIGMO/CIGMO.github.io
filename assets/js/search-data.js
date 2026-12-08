@@ -99,7 +99,7 @@ ninja.data = [{
               window.location.href = "/people/darbon_jerome/";
             },},{id: "people-dohyun-kim",
           title: 'Dohyun Kim',
-          description: "Postdoctoral Researcher",
+          description: "Research Scientist",
           section: "People",handler: () => {
               window.location.href = "/people/dohyun_kim/";
             },},{id: "people-brook-eyob",
