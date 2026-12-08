@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Dohyun Kim
-description: Postdoctoral Researcher
+description: Research Scientist
 affiliation: Brown University
 importance: 1
 img: assets/img/profile_pictures/dohyun_kim.jpg

@@ -53,6 +53,7 @@ EXCLUDED = {
     "2509.16499": "A Closer Look at Model Collapse, left out on request",
     "2508.10684": "MDNS, left out on request",
     "2507.08965": "Improving Classifier-Free Guidance in Masked Diffusion, left out on request",
+    "2611.27027": "Acknowledges PSAAP-IV award DE-NA0004265 (another center), not DE-NA0004261",
 }
 
 
